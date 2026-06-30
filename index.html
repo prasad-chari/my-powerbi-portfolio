@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Power BI Dashboard Portfolio</title>
+    <title>My Interactive Excel Dashboard Portfolio</title>
     <style>
         body {
             margin: 0;
@@ -29,12 +29,19 @@
             padding: 20px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
             border-radius: 8px;
-            text-align: center;
+            box-sizing: border-box;
         }
-        iframe {
-            border: none;
+        /* Tailored container window to fit Excel web app controls cleanly */
+        .excel-iframe-container {
             width: 100%;
-            height: 600px;
+            height: 700px;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+        .excel-iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
         }
     </style>
 </head>
@@ -42,12 +49,14 @@
 
     <header>
         <h1>Data Analytics Presentation</h1>
-        <p>Interactive Power BI Dashboard Website</p>
+        <p>Interactive Spreadsheet Dashboard Website</p>
     </header>
 
     <div class="container">
-        <!-- PASTE YOUR IFRAME CODE DIRECTLY BELOW THIS LINE -->
-        <iframe title="COVID-19 Search Trends" width="100%" height="600" src="https://powerbi.com" frameborder="0" allowFullScreen="true"></iframe>
+        <!-- YOUR SPECIFIC ONEDRIVE EMBED CODE INTEGRATED BELOW -->
+        <div class="excel-iframe-container">
+            <iframe src="https://1drv.ms/x/c/15563c00b78b338c/IQR7AwGnk8QVR69mCLFPYBv8AQTozv835E8CiABnr5dwm58" frameborder="0" scrolling="no"></iframe>
+        </div>
     </div>
 
 </body>
